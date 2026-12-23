@@ -9,7 +9,9 @@ How much would an auto ride cost you? There is a minimum fare and then a charge 
 <!-- truncate -->
 
 “You said a hundred steps!”
+
 “Yes.”
+
 “I have already walked a hundred and twenty. Where is the beach?”
 
 As children, we have all tried walking in someone else’s footsteps on the beach. If it was one of our parents walking ahead of us, we had to stretch our legs a little more. Sometimes, even jump. Now, how far is the sea from your house? Ask someone who has walked that distance often enough and the answer could well be, “Some hundred steps from here.” Well, whose steps? We have been using one thing we know to get a fair idea of another for a very long time. I am sure we have all done this in our lives.
